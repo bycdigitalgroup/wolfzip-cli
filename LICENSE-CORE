@@ -1,0 +1,29 @@
+WolfZip Core Binary License, version 1.0
+Copyright (c) 2026 BYC Digital. All rights reserved.
+
+This license covers the WolfZip core engine: its source code and every compiled
+form of it, including wolfzip.wasm, the native WolfZip libraries and the core
+code contained in WolfZip executables (the "Core"). The source code is not
+published and no right to it is granted.
+
+1. Grant. Free of charge, you may use the compiled Core for any purpose,
+   including commercial use, and you may copy and redistribute it, on its own or
+   as part of your own applications and services, without royalty.
+
+2. Conditions. You must redistribute the Core unmodified and include this
+   license and the accompanying third-party notices.
+
+3. Restrictions. You may not modify, adapt, translate or create derivative
+   works of the Core; reverse engineer, decompile or disassemble it, except to
+   the extent that applicable law expressly permits this despite this
+   restriction; remove copyright or license notices; or sell the Core by itself
+   or present it as your own product.
+
+4. Trademarks. This license grants no right to the WolfZip or BYC Digital names
+   or logos, except to state truthfully that your product uses WolfZip.
+
+5. No warranty. THE CORE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, BYC DIGITAL IS
+   NOT LIABLE FOR ANY DAMAGES, INCLUDING LOSS OF DATA, ARISING FROM THE CORE.
+
+6. Termination. These rights end automatically if you breach this license.

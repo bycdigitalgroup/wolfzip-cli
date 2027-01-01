@@ -1,0 +1,81 @@
+{
+  "name": "@bycdigitalgroup/wolfzip-cli",
+  "version": "1.0.0",
+  "description": "WolfZip command line tool (native executable)",
+  "bin": {
+    "wolfzip": "bin/wolfzip.js"
+  },
+  "files": [
+    "bin",
+    "native",
+    "logo.png",
+    "LICENSE",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "LICENSE-CORE",
+    "THIRD-PARTY-NOTICES.txt"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "wolfzip",
+    "wzip",
+    "compression",
+    "decompression",
+    "compress",
+    "decompress",
+    "archive",
+    "archiver",
+    "lz77",
+    "rans",
+    "encryption",
+    "argon2",
+    "xchacha20-poly1305",
+    "recovery",
+    "reed-solomon",
+    "backup",
+    "bycdigital",
+    "cli",
+    "command-line",
+    "zip",
+    "unzip",
+    "7z",
+    "tar",
+    "gzip",
+    "xz",
+    "rar",
+    "unrar",
+    "extract",
+    "native"
+  ],
+  "author": {
+    "name": "BYC Digital",
+    "email": "bycdigitalgroup@gmail.com"
+  },
+  "homepage": "https://github.com/bycdigitalgroup/wolfzip-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bycdigitalgroup/wolfzip-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bycdigitalgroup/wolfzip-cli/issues",
+    "email": "bycdigitalgroup@gmail.com"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "scripts": {
+    "prepublishOnly": "node -e \"for(const t of ['linux-x64/wolfzip','linux-arm64/wolfzip','darwin-x64/wolfzip','darwin-arm64/wolfzip','win32-x64/wolfzip.exe','win32-arm64/wolfzip.exe'])require('fs').accessSync('native/'+t)\""
+  }
+}

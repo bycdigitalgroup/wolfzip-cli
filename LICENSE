@@ -1,0 +1,12 @@
+WolfZip licensing
+=================
+
+This package has two parts:
+
+* The WolfZip command line tool, format readers and language wrappers (source
+  code): MIT OR Apache-2.0, at your option. See LICENSE-MIT and LICENSE-APACHE.
+* The WolfZip core engine (compiled form): free to use and redistribute, not to
+  be modified. See LICENSE-CORE.
+
+Third-party components are listed in THIRD-PARTY-NOTICES.txt. The command line tool includes the UnRAR
+library: it may be used to extract RAR archives, not to re-create the RAR compression algorithm.
